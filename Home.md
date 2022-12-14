@@ -14,4 +14,4 @@ Welcome to the TraitFest-2023 wiki!
 ### Resources
 * [About the Phenoscape Knowledgebase](About-the-KB) (KB)
 * [Learning about the KB](Learning-about-the-KB)
-* Glossary
+* [Glossary of Terms](Glossary-of-Terms)
