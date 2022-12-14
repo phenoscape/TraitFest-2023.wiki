@@ -1,0 +1,1 @@
+[Lars et al. S1 Glossary](https://static-content.springer.com/esm/art%3A10.1186%2Fs13326-022-00268-2/MediaObjects/13326_2022_268_MOESM1_ESM.pdf) (doi:10.1186/s13326-022-00268-2)
