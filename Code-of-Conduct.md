@@ -1,4 +1,4 @@
-(Code of Conduct)[https://github.com/phenoscape/TraitFest-2023/blob/main/CODE_OF_CONDUCT.md]
+## [Code of Conduct](https://github.com/phenoscape/TraitFest-2023/blob/main/CODE_OF_CONDUCT.md) 
 
 _Everyone participating in the workshop must agree to the following Code of Conduct. This Code of Conduct is adapted from [Hackbright Academy's Code of Conduct](https://hackbrightacademy.com/code-of-conduct-for-hackathons/), with very minor modifications._
 
