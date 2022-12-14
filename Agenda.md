@@ -1,6 +1,6 @@
 _This is currently in draft stage and still developing. Input welcome, please use the [issue tracker](https://github.com/phenoscape/TraitFest-2023/issues)._
 
-## Day 1 (Dec 11)
+## Day 1 (Jan 23)
 
 | Time | Activity | Lead |
 |------|----------|------|
@@ -17,13 +17,13 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | 5:00 | Regroup, remaining boot camps
 | 6:30 | Dinner
  
-## Days 2-3 (Dec 12-13)
+## Days 2-3 (Jan 24-25)
 * 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day
 * 9:30am - 5.30pm: Work in subgroups
 
 _Each subgroup to coordinate coffee and lunch breaks._
 
-## Day 4 (Dec 14)
+## Day 4 (Jan 26)
 * 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day
 * 1:00pm Report out from subgroups on accomplishments, challenges, follow-up plans
 * 2:30pm Wrap up
