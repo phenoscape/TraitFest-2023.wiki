@@ -1,1 +1,3 @@
-To be filled out by participants
+| Name |GitHub ID |Institution |Interests |Skills |
+|------|--------|-----|-------------------|-------------------|
+| [Jennifer C. Girón](https://sites.google.com/view/jcgiron/home) [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0002-0851-6883)| JCGiron | Texas Tech University | Insect Anatomy Ontologies; Beetle anatomy, taxonomy and systematics; applications of anatomy ontologies | Ontology development using the [Ontology Develoment Kit](https://github.com/INCATools/ontology-development-kit); basics of collaborative work using GitHub
