@@ -36,6 +36,16 @@
 
 * Phenex [youtube tutorial](https://www.youtube.com/channel/UCEJqJ6r00D5W61tv1K4xDvA?themeRefresh=1). Short demo videos on using Phenex to annotate phylogenetic matrices with ontology terms using the Entity–Quality syntax for describing phenotypes.
 
+### Data content
+
+* The Phenoscape KB contains ontology-annotated phenotypic data for vertebrates and their skeletal features curated from published phylogenetic studies.
+Examples of data content along the axes of taxonomy and anatomy are given below.
+Top: data query results for a taxonomci group, [catfishes](https://kb.phenoscape.org/facet?quality=&publicationsPage=1&tab=taxa&geneAnnotationsPage=1&includeParts=false&includeSerialHomologs=false&includeHistoricalHomologs=false&phenotypesPage=1&taxon=VTO%3A0034991&genesPage=1&taxaAnnotationsPage=1&taxaPage=1&entity=&qualityMode=quality) (Order Siluriformes)
+Bottom: data query results for a trait, parts of the [neurocranium](https://kb.phenoscape.org/facet?quality=&publicationsPage=1&tab=phenotypes&geneAnnotationsPage=1&includeParts=true&includeSerialHomologs=false&includeHistoricalHomologs=false&phenotypesPage=1&taxon=&genesPage=1&taxaAnnotationsPage=1&taxaPage=1&entity=UBERON%3A0001703&qualityMode=quality)
+
+    [![KB data content across orders within otophysi](add image)](http://kb.phenoscape.org/#/visualization)
+    [![KB data content across parts of the neurocranium](add image)](http://kb.phenoscape.org/#/visualization)
+
 ### Software for accessing and analyzing KB data 
 * [Phenoscape KB web user interface](https://kb.phenoscape.org/) - browse phenotype annotations in the KB by anatomy, quality, taxonomy, and publication.
 * [Phenoscape API](https://kb.phenoscape.org/api/v2/docs/). Phenoscape's publicly accessible web service APIs with service documentation and automatically generated code examples.
