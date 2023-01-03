@@ -37,7 +37,7 @@ Examples of data content along the axes of taxonomy and anatomy are given below.
 
     - Bottom: data query results for a trait, parts of the [neurocranium](https://kb.phenoscape.org/facet?quality=&publicationsPage=1&tab=phenotypes&geneAnnotationsPage=1&includeParts=true&includeSerialHomologs=false&includeHistoricalHomologs=false&phenotypesPage=1&taxon=&genesPage=1&taxaAnnotationsPage=1&taxaPage=1&entity=UBERON%3A0001703&qualityMode=quality)
 
-![KB data content across orders within catfishes (Siluriformes)](https://drive.google.com/uc?export=view&id=1B8GBSVS3jvFqAuvSsLmXtvhxPUCd5-1Y)
+![KB data content across orders within Siluriformes (catfishes)](https://drive.google.com/uc?export=view&id=1B8GBSVS3jvFqAuvSsLmXtvhxPUCd5-1Y)
 
 ![KB data content across parts of the neurocranium](https://drive.google.com/uc?export=view&id=1gjTCzfB_b8HnF2Yowo1x0UQB7Es31sMJ)
 
