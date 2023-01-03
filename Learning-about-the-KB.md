@@ -53,6 +53,21 @@ Bottom: data query results for a trait, parts of the [neurocranium](https://kb.p
 * [OntoTrace](https://kb.phenoscape.org/ontotrace) - tool used to query the KB for a synthetic character matrix of asserted and inferred presence/absence characters for anatomical structures. OntoTrace is also accessible by using RPhenoscape. 
 * [PARAMO](https://github.com/sergeitarasov/PARAMO) - R package for reconstructing organismal ancestral anatomies by modeling anatomical dependencies and using ontology-informed amalgamation of stochastic maps to reconstruct phenotypic evolution at different levels of anatomical hierarchy.
 
+### Data formats
+
+* Most API methods return data in **JSON** format. The structure of the returned data for each of the services is documented in the REST API documentation (see above). Typically, the identifier for a data item is returned as an IRI in the value of the `@id` property. Services that return lists of results place the list inside a top-level `results` property. Services that support paging of results will return the total items available (instead of returning results) when the `total=true` parameter is included. These results will return a single integer as the value of the `total` property. 
+
+  Several services support returning TSV via content-negotiation (documented in the response section of the API documentation). TSV can be obtained by requesting the `text/plain` content type. If JSON is desired, an `application/json` content type should always be requested in the Accept header, since additional return formats may be added in the future.
+
+* API methods that return a data matrix return data in **NeXML** format. The following papers may be useful in this regard:
+    - Vos RA, Balhoff JP, Caravas JA, Holder MT, Lapp H, Maddison WP, et al. **NeXML: rich, extensible, and verifiable representation of comparative data and metadata**. Syst Biol. 2012;61: 675–689. [doi:10.1093/sysbio/sys025](http://dx.doi.org/10.1093/sysbio/sys025)
+
+      _A description of the NeXML format as an exchange standard for comparative evolutionary analysis._
+
+    - Boettiger C, Chamberlain S, Vos R, Lapp H. **RNeXML: a package for reading and writing richly annotated phylogenetic, character and trait data in R**. Methods Ecol Evol. 2016;7: 352–357. [doi:10.1111/2041-210X.12469](http://dx.doi.org/10.1111/2041-210X.12469)
+
+      _A description of how the R package RNeXML does the heavy lifting of parsing NeXML in R to make it easy to consume for R users. Unfortunately there currently aren't comparable packages/libraries in other languages._
+
 ### KB data model:
 
 * Schematic diagram of the data flow into and out of the KB (Figure 1 in Balhoff _et al_, 2016), which is from the Phenoscape Wiki page on the KB build process:
