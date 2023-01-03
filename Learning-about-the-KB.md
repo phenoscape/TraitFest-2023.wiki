@@ -52,3 +52,13 @@ Bottom: data query results for a trait, parts of the [neurocranium](https://kb.p
 * [RPhenoscape](https://rphenoscape.phenoscape.org/) - R package that facilitates interfacing with the Phenoscape KB for searching ontology terms, querying data matrices, obtaining dependency matrices, and computing semantic similarity metrics.
 * [OntoTrace](https://kb.phenoscape.org/ontotrace) - tool used to query the KB for a synthetic character matrix of asserted and inferred presence/absence characters for anatomical structures. OntoTrace is also accessible by using RPhenoscape. 
 * [PARAMO](https://github.com/sergeitarasov/PARAMO) - R package for reconstructing organismal ancestral anatomies by modeling anatomical dependencies and using ontology-informed amalgamation of stochastic maps to reconstruct phenotypic evolution at different levels of anatomical hierarchy.
+
+### KB data model:
+
+* Schematic diagram of the data flow into and out of the KB (Figure 1 in Balhoff _et al_, 2016), which is from the Phenoscape Wiki page on the KB build process:
+
+    [![Phenoscape build process](https://wiki.phenoscape.org/wg/phenoscape/images/8/8c/PhenoscapeKB-build-process.png)](https://wiki.phenoscape.org/wiki/KB_build_process)
+
+* Schematic of the triple model in which data are represented in the KB ([high-res version](https://wiki.phenoscape.org/wg/phenoscape/images/1/18/PhenoscapeKB-RDF-model.png)):
+
+    [![Triple model of the data in the KB](https://wiki.phenoscape.org/wg/phenoscape/images/1/18/PhenoscapeKB-RDF-model.png)](https://wiki.phenoscape.org/wiki/KB_build_process#RDF_data_model)
