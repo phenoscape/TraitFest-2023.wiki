@@ -4,4 +4,4 @@ The KB is built on the RDF and OWL semantic web standards and consists of a back
 
 The current Phenoscape subproject, [SCATE](https://scate.phenoscape.org/) (Semantics for Comparative Analysis of Trait Evolution), is creating infrastructure that provides comparative trait analysis tools easy access to algorithms powered by machine reasoning with the semantics of trait descriptions.
 
-Further details, including relevant publications, KB data model, and API documentation can be found at [Learning about the KB].
+Further details, including relevant publications, KB data model, and API documentation can be found at [Learning about the KB](https://github.com/phenoscape/TraitFest-2023/wiki/Learning-about-the-KB).
