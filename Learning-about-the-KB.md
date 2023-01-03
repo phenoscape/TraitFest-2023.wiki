@@ -29,3 +29,16 @@
 * Boettiger C, Chamberlain S, Vos R, Lapp H. RNeXML: a package for reading and writing richly annotated phylogenetic, character and trait data in R. Methods Ecol Evol. 2016;7: 352–357. [doi:10.1111/2041-210X.12469](http://dx.doi.org/10.1111/2041-210X.12469)
 
   _A description of how the R package RNeXML does the heavy lifting of parsing NeXML in R to make it easy to consume for R users. Unfortunately there currently aren't comparable packages/libraries in other languages._
+
+### Tutorials
+
+* “Short Course: [Phylogenetic Comparative Analysis of Integrated Anatomical Traits:](https://phenoscape.org/scate-shortcourse/index.html)”. This tutorial covers using the KB user interface, RPhenoscape and PARAMO to access phenotypes and associated semantic data from the KB. The materials are available in RMarkdown files that can be run interactively in the R environment, or the rendered versions can be viewed for RPhenoscape [here](https://phenoscape.org/scate-shortcourse/articles/01_rphenoscape.html) and PARAMO [here](https://phenoscape.org/scate-shortcourse/articles/PARAMO.html).
+
+* Phenex [youtube tutorial](https://www.youtube.com/channel/UCEJqJ6r00D5W61tv1K4xDvA?themeRefresh=1). Short demo videos on using Phenex to annotate phylogenetic matrices with ontology terms using the Entity–Quality syntax for describing phenotypes.
+
+### Software for accessing and analyzing KB data 
+* [Phenoscape KB web user interface](https://kb.phenoscape.org/) - browse phenotype annotations in the KB by anatomy, quality, taxonomy, and publication.
+* [Phenoscape API](https://kb.phenoscape.org/api/v2/docs/). Phenoscape's publicly accessible web service APIs with service documentation and automatically generated code examples.
+* [RPhenoscape](https://rphenoscape.phenoscape.org/) - R package that facilitates interfacing with the Phenoscape KB for searching ontology terms, querying data matrices, obtaining dependency matrices, and computing semantic similarity metrics.
+* [OntoTrace](https://kb.phenoscape.org/ontotrace) - tool used to query the KB for a synthetic character matrix of asserted and inferred presence/absence characters for anatomical structures. OntoTrace is also accessible by using RPhenoscape. 
+* [PARAMO](https://github.com/sergeitarasov/PARAMO) - R package for reconstructing organismal ancestral anatomies by modeling anatomical dependencies and using ontology-informed amalgamation of stochastic maps to reconstruct phenotypic evolution at different levels of anatomical hierarchy.
