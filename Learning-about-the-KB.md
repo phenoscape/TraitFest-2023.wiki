@@ -62,7 +62,7 @@ Bottom: data query results for a trait, parts of the [neurocranium](https://kb.p
 
 ### KB data model:
 
-* Schematic diagram of the data flow into and out of the KB (Figure 1 in Balhoff _et al_, 2016), which is from the Phenoscape Wiki page on the KB build process:
+* Schematic diagram of the data flow into and out of the KB (Figure 1 in Balhoff _et al_, 2016). The KB build process is also described on the [Phenoscape Wiki](https://wiki.phenoscape.org/wiki/KB_build_process).
 
     [![Phenoscape build process](https://wiki.phenoscape.org/wg/phenoscape/images/8/8c/PhenoscapeKB-build-process.png)](https://wiki.phenoscape.org/wiki/KB_build_process)
 
