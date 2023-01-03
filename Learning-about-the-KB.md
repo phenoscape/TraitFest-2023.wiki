@@ -33,9 +33,9 @@
 * The Phenoscape KB contains ontology-annotated phenotypic data for vertebrates and their skeletal features curated from published phylogenetic studies.
 Examples of data content along the axes of taxonomy and anatomy are given below.
 
- + Top: data query results for a taxonomic group, [catfishes](https://kb.phenoscape.org/facet?quality=&publicationsPage=1&tab=taxa&geneAnnotationsPage=1&includeParts=false&includeSerialHomologs=false&includeHistoricalHomologs=false&phenotypesPage=1&taxon=VTO%3A0034991&genesPage=1&taxaAnnotationsPage=1&taxaPage=1&entity=&qualityMode=quality) (Order Siluriformes)
+    - Top: data query results for a taxonomic group, [catfishes](https://kb.phenoscape.org/facet?quality=&publicationsPage=1&tab=taxa&geneAnnotationsPage=1&includeParts=false&includeSerialHomologs=false&includeHistoricalHomologs=false&phenotypesPage=1&taxon=VTO%3A0034991&genesPage=1&taxaAnnotationsPage=1&taxaPage=1&entity=&qualityMode=quality) (Order Siluriformes)
 
- + Bottom: data query results for a trait, parts of the [neurocranium](https://kb.phenoscape.org/facet?quality=&publicationsPage=1&tab=phenotypes&geneAnnotationsPage=1&includeParts=true&includeSerialHomologs=false&includeHistoricalHomologs=false&phenotypesPage=1&taxon=&genesPage=1&taxaAnnotationsPage=1&taxaPage=1&entity=UBERON%3A0001703&qualityMode=quality)
+    - Bottom: data query results for a trait, parts of the [neurocranium](https://kb.phenoscape.org/facet?quality=&publicationsPage=1&tab=phenotypes&geneAnnotationsPage=1&includeParts=true&includeSerialHomologs=false&includeHistoricalHomologs=false&phenotypesPage=1&taxon=&genesPage=1&taxaAnnotationsPage=1&taxaPage=1&entity=UBERON%3A0001703&qualityMode=quality)
 
 ![KB data content across orders within catfishes (Siluriformes)](https://drive.google.com/uc?export=view&id=1B8GBSVS3jvFqAuvSsLmXtvhxPUCd5-1Y)
 
