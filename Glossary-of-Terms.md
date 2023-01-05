@@ -8,7 +8,7 @@ This glossary contains a list of commonly used ontology-related terms, particula
  
 * **Inference** - A statement (in our case, a phenotype statement) that is a logical consequence from an asserted fact or facts. For example, the presence of a pectoral fin can be inferred from the presence of pectoral fin rays because the term ‘pectoral fin ray’ in the anatomy ontology has a part_of relationship to ‘pectoral fin’.
  
-* **Phenoscape KB **- [Phenoscape Knowledgebase](https://kb.phenoscape.org/). datastore of computable phenotypes for studies of evolution and genetics
+* **Phenoscape KB**- [Phenoscape Knowledgebase](https://kb.phenoscape.org/). datastore of computable phenotypes for studies of evolution and genetics
  
 * **Quality** - A term that describes how an entity varies in its features (e.g., shape, size, color…). Phenotypic qualities are represented by terms from the [PATO ontology](https://www.ebi.ac.uk/ols/ontologies/pato)
  
@@ -16,8 +16,8 @@ This glossary contains a list of commonly used ontology-related terms, particula
  
 * **OntoTrace** - A KB tool that automatically generates synthetic presence/absence supermatrices from phenotypes in the KB. For any anatomical entity and taxon, OntoTrace produces a matrix containing both author-asserted and inferred presence/absence characters.
  
-* ** Phenotype annotation**- An annotation of a phenotypic description with terms from an anatomy ontology and quality ontology.
+* **Phenotype annotation**- An annotation of a phenotypic description with terms from an anatomy ontology and quality ontology.
  
-* ** Taxon annotations**- Phenotypes that are linked to taxa. In Phenoscape, taxa are represented by terms from the Vertebrate Taxonomy Ontology
+* **Taxon annotations**- Phenotypes that are linked to taxa. In Phenoscape, taxa are represented by terms from the Vertebrate Taxonomy Ontology
  
 * **Trait** - An observable feature of an organism.
