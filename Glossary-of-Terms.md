@@ -11,7 +11,7 @@ This glossary contains a list of commonly used ontology-related terms, particula
  
 * **Class** - A grouping concept for defining a general group. A class is always defined intensectionally by a predicate (i.e. connotative definition). Class definitions are universal or contingent statements that carry semantic conceptual content. All instances of a class possess the predicate that defines the class.
 
-8 **Description logics (DL)** - DL are a family of formal knowledge representation languages and as such provide the logical formalism for ontologies and the Semantic Web. OWL is based on DL. DLs are usually more expressive than propositional logic but less expressive than first-order logic. In DL, TBox expressions are distinguished from ABox expressions, with the former carrying universal statements and the latter assertional statements. 
+* **Description logics (DL)** - DL are a family of formal knowledge representation languages and as such provide the logical formalism for ontologies and the Semantic Web. OWL is based on DL. DLs are usually more expressive than propositional logic but less expressive than first-order logic. In DL, TBox expressions are distinguished from ABox expressions, with the former carrying universal statements and the latter assertional statements. 
 
 * **Entity** - An organismal feature, such as an anatomical part, function, or behavior. In Phenoscape, anatomical entities are represented by terms from the[ Uberon anatomy ontology](https://www.ebi.ac.uk/ols/ontologies/uberon)
  
@@ -21,7 +21,7 @@ This glossary contains a list of commonly used ontology-related terms, particula
 
 * **OWL** - The Web Ontology Language (OWL) is a set of knowledge representation languages for authoring semantic graphs. They are characterized by formal semantics and build upon RDF. OWL provides three increasingly expressive sub-languages, i.e. OWL Lite, OWL DL, and OWL Full, that support reasoning based on description logics to varying degrees.
 
-* **Phenoscape KB**- [Phenoscape Knowledgebase](https://kb.phenoscape.org/). datastore of computable phenotypes for studies of evolution and genetics
+* **Phenoscape KB**- [Phenoscape Knowledgebase](https://kb.phenoscape.org/) is a datastore of computable phenotypes for studies of evolution and genetics.
  
 * **Resource Description Framework (RDF)** - A standard for describing web resources and their relationships. This is formatted as subject-predicate-object, e.g., zebrafish (NCBITaxon:7955) has a (NCIT:C82846) dorsal fin (ZFA:0001173). The Resource Description Framework (RDF) is a set of specifications of the World Wide Web Consortium (W3C) and is commonly used as a general method for modeling information using web resources. It provides a variety of syntax notations and data serialization formats and follows the general syntax of a triple statement. RDF plays an important role in knowledge management, ontologies, and the Semantic Web
 
