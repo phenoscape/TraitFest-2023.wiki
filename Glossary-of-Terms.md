@@ -29,7 +29,7 @@ This glossary contains a list of commonly used ontology-related terms, particula
  
 * **Ontology** - [Ontologies](https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html) are knowledge graphs that represent the knowledge for a particular domain (e.g., anatomy, taxonomy, environment), with terms (concepts) linked by well-defined relationships.
  
-* **OntoTrace** - A KB tool that automatically generates synthetic presence/absence supermatrices from phenotypes in the KB. For any anatomical entity and taxon, OntoTrace produces a matrix containing both author-asserted and inferred presence/absence characters.
+* **OntoTrace** - A Phenoscape KB tool that automatically generates synthetic presence/absence supermatrices from phenotypes in the KB. For any anatomical entity and taxon, OntoTrace produces a matrix containing both author-asserted and inferred presence/absence characters.
  
 * **Phenotype annotation**- An annotation of a phenotypic description with terms from an anatomy ontology and quality ontology.
  
