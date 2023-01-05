@@ -1,4 +1,4 @@
-This glossary contains a list of commonly used ontology-related terms, particularly those you might encounter in Phenoscape KB or related resources. Some terms are copied from the [glossary](https://static-content.springer.com/esm/art%3A10.1186%2Fs13326-022-00268-2/MediaObjects/13326_2022_268_MOESM1_ESM.pdf) in [Vogt et al (2022; J Bio Med Sem 13, 18)](https://doi.org/10.1186/s13326-022-00268-2), and a larger list of terms can be found in that document. 
+This glossary contains a list of commonly used ontology-related terms, particularly those you might encounter in Phenoscape KB or related resources. Some terms are copied from the [glossary](https://static-content.springer.com/esm/art%3A10.1186%2Fs13326-022-00268-2/MediaObjects/13326_2022_268_MOESM1_ESM.pdf) in [Vogt et al (2022)](https://doi.org/10.1186/s13326-022-00268-2), and a larger list of terms can be found in that document. 
  
 * **Annotation** - Ontology terms tagged to free-text such as a character description or a taxon name
  
@@ -16,8 +16,8 @@ This glossary contains a list of commonly used ontology-related terms, particula
  
 * **OntoTrace** - A KB tool that automatically generates synthetic presence/absence supermatrices from phenotypes in the KB. For any anatomical entity and taxon, OntoTrace produces a matrix containing both author-asserted and inferred presence/absence characters.
  
-* ** Phenotype annotation **- An annotation of a phenotypic description with terms from an anatomy ontology and quality ontology.
+* ** Phenotype annotation**- An annotation of a phenotypic description with terms from an anatomy ontology and quality ontology.
  
-* ** Taxon annotations **- Phenotypes that are linked to taxa. In Phenoscape, taxa are represented by terms from the Vertebrate Taxonomy Ontology
+* ** Taxon annotations**- Phenotypes that are linked to taxa. In Phenoscape, taxa are represented by terms from the Vertebrate Taxonomy Ontology
  
 * **Trait** - An observable feature of an organism.
