@@ -50,6 +50,7 @@ Examples of data content along the axes of taxonomy and anatomy are given below.
 * [Phenoscape KB web user interface](https://kb.phenoscape.org/) - browse phenotype annotations in the KB by anatomy, quality, taxonomy, and publication.
 * [Phenoscape API](https://kb.phenoscape.org/api/v2/docs/). Phenoscape's publicly accessible web service APIs with service documentation and automatically generated code examples.
 * [RPhenoscape](https://rphenoscape.phenoscape.org/) - R package that facilitates interfacing with the Phenoscape KB for searching ontology terms, querying data matrices, obtaining dependency matrices, and computing semantic similarity metrics.
+*[rphenoscate](https://github.com/uyedaj/rphenoscate) - R package that integrates anatomy ontologies in evolutionary models, including functions for assessing anatomical dependencies and semantic similarity metrics for phenotypes, and generating phylogenetic matrices based on mutual exclusivity of semantic phenotypes. 
 * [OntoTrace](https://kb.phenoscape.org/ontotrace) - tool used to query the KB for a synthetic character matrix of asserted and inferred presence/absence characters for anatomical structures. OntoTrace is also accessible by using RPhenoscape. 
 * [PARAMO](https://github.com/sergeitarasov/PARAMO) - R package for reconstructing organismal ancestral anatomies by modeling anatomical dependencies and using ontology-informed amalgamation of stochastic maps to reconstruct phenotypic evolution at different levels of anatomical hierarchy.
 
