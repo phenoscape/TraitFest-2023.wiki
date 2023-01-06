@@ -6,6 +6,9 @@
 
   _Paper that describes evaluating phylogenetic information across characters for correspondence to the hierarchical structure and dependencies of anatomy, using anatomical dependencies and semantic similarity distance matrices obtained from Phenoscape KB._
 
+* Tarasov, S. (2021) **New phylogenetic Markov models for inapplicable morphological characters** bioRxiv 2021.04.26.441495 [doi:10.1101/2021.04.26.441495](https://doi.org/10.1101/2021.04.26.441495)
+  _Paper that describes the models used in PARAMO and rphenoscate for analysis of anatomically dependent morphological characters. For additional descriptions of the models, see the [corHMM vignette]([https://cran.r-project.org/web/packages/corHMM/vignettes/corHMMv2.1-vignette.pdf].
+
 * Tarasov, S., Mikó, I., Yoder, M.J., Uyeda, J.C. (2019) **PARAMO: A pipeline for reconstructing ancestral anatomies using ontologies and stochastic mapping.** Insect Systematics and Diversity, Volume 3, Issue 6, [doi:10.1093/isd/ixz009](https://doi.org/10.1093/isd/ixz009)
 
   _Paper that demonstrates the use of anatomical dependencies such as those available through Phenoscape KB to reconstruct the evolution of anatomical entities at different hierarchical levels._
