@@ -26,6 +26,6 @@ _This is currently in draft stage and still developing. Input welcome, please us
 _Each subgroup to coordinate coffee and lunch breaks._
 
 ## Day 4 (Jan 26)
-* 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day
-* 1:00pm Report out from subgroups on accomplishments, challenges, follow-up plans
-* 2:30pm Wrap up
+<!-- * 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day -->
+* 12:00pm Report out from subgroups on accomplishments, challenges, follow-up plans
+* 1:30pm Wrap up
