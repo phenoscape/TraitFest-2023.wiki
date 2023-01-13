@@ -5,15 +5,18 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | Time | Activity | Lead |
 |------|----------|------|
 | 8:30am | _Arrival and getting set up_
-| 9:00 | Welcome | Hilmar
-| 9:15 | Keynote: TBA
-| 10:00 | _Coffee Break_
-| 10:20 | Icebreaker & Intros | TBA
-| 11:00 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) exercise, part 1
-| 12:00pm | _Lunch_
-| 1:00 | Open Space, part 2 | Hilmar
-| 2:30 | _Coffee break_
-| 3:00 | Bootcamps, intra-subgroup planning
+| 8:45 | Welcome | Hilmar
+| 9:00 | Keynote | Tanya Berger-Wolf, Ohio State University, Imageomics PI
+| 9:30 | Intros: one minute per person | Everyone (be prepared)
+| 10:15 | _Coffee Break_
+| 10:30 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 1
+| 11:15 | Discussion and refinement 
+| 12:00 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 2
+| 12:15 | Discussion and refinement
+| 12:30pm | _Catered lunch_
+| 1:30 | Bootcamps, intra-subgroup planning
+| 3:00 | _Coffee break_
+| 3:15 | Bootcamps, intra-subgroup planning
 | 5:00 | Regroup, remaining boot camps
 | 6:30 | Dinner
  
