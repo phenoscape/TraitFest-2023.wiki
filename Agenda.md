@@ -12,7 +12,6 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | 10:30 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 1
 | 11:15 | Discussion and refinement 
 | 12:00 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 2
-| 12:15 | Discussion and refinement
 | 12:30pm | _Catered lunch_
 | 1:30 | Bootcamps, intra-subgroup planning
 | 3:00 | _Coffee break_
