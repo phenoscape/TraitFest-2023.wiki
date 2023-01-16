@@ -1,7 +1,7 @@
 Welcome to the TraitFest-2023 wiki!
 
 
-## Computable evolutionary phenotype knowledge: a hands-on workshop
+## Phenoscape TraitFest 2023: a hands-on workshop
 
 **Dates**: Jan 23-26, 2023<br/>
 **Location**: [RENCI, 100 Europa Drive, Suite 540, Chapel Hill, NC 27517](https://renci.org/mission-and-vision/locations/)
