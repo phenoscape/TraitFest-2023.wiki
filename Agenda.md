@@ -13,10 +13,9 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | 11:15 | Discussion and refinement 
 | 12:00 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 2
 | 12:30pm | _Catered lunch_
-| 1:30 | Bootcamps, intra-subgroup planning
+| 1:30 | Bootcamps, work in subgroups
 | 3:00 | _Coffee break_
-| 3:15 | Bootcamps, intra-subgroup planning
-| 5:00 | Regroup, remaining boot camps
+| 3:15 | Bootcamps, work in subgroups
 | 6:30 | Dinner
  
 ## Days 2-3 (Jan 24-25)
