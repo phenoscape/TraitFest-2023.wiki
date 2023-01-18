@@ -61,6 +61,10 @@ Examples of data content along the axes of taxonomy and anatomy are given below.
 
   _Paper that describes evaluating phylogenetic information across characters for correspondence to the hierarchical structure and dependencies of anatomy, using anatomical dependencies and semantic similarity distance matrices obtained from Phenoscape KB._
 
+* Fernando, P.C., Mabee, P.M., Zeng, E. (2021) Gene network module changes associated with the vertebrate fin to limb transition. bioRxiv 2021.01.28.428646; [doi:10.1101/2021.01.28.428646](https://doi.org/10.1101/2021.01.28.428646)
+
+ _Paper that describes a network-based computational method for identifying gene module changes at key vertebrate evolutionary transitions.
+
 * Tarasov, S. (2021) **New phylogenetic Markov models for inapplicable morphological characters** bioRxiv 2021.04.26.441495 [doi:10.1101/2021.04.26.441495](https://doi.org/10.1101/2021.04.26.441495)
 
   _Paper that describes the models used in PARAMO and rphenoscate for analysis of anatomically dependent morphological characters. For additional descriptions of the models, see the [**corHMM vignette**](https://cran.r-project.org/web/packages/corHMM/vignettes/corHMMv2.1-vignette.pdf)._
@@ -68,6 +72,10 @@ Examples of data content along the axes of taxonomy and anatomy are given below.
 * Tarasov, S., Mikó, I., Yoder, M.J., Uyeda, J.C. (2019) **PARAMO: A pipeline for reconstructing ancestral anatomies using ontologies and stochastic mapping.** Insect Systematics and Diversity, Volume 3, Issue 6, [doi:10.1093/isd/ixz009](https://doi.org/10.1093/isd/ixz009)
 
   _Paper that demonstrates the use of anatomical dependencies such as those available through Phenoscape KB to reconstruct the evolution of anatomical entities at different hierarchical levels._
+
+* Jackson, L.M., Fernando, P.C., Hanscom, J.S., Balhoff, J.P., Mabee, P.M. (2018) **Automated integration of trees and traits: a case study using paired fin loss across teleost fishes.** Systematic Biology, 67(4):559–575, [doi:10.1093/sysbio/syx098](https://doi.org/10.1093/sysbio/syx098)
+
+ _Example of applying OntoTrace to generate a synthetic presence-absence matrix for a large scale macroevolutionary study.
 
 * Balhoff JP, Phenoscape Project Team. **The Phenoscape Knowledgebase: tools and APIs for computing across phenotypes from evolutionary diversity and model organisms.** bioRxiv. 2016. p. 071951. [doi:10.1101/071951](http://doi.org/10.1101/071951)
 
