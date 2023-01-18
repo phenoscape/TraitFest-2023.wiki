@@ -63,7 +63,7 @@ Examples of data content along the axes of taxonomy and anatomy are given below.
 
 * Fernando, P.C., Mabee, P.M., Zeng, E. (2021) Gene network module changes associated with the vertebrate fin to limb transition. bioRxiv 2021.01.28.428646; [doi:10.1101/2021.01.28.428646](https://doi.org/10.1101/2021.01.28.428646)
 
- _Paper that describes a network-based computational method for identifying gene module changes at key vertebrate evolutionary transitions._
+  _Paper that describes a network-based computational method for identifying gene module changes at key vertebrate evolutionary transitions._
 
 * Tarasov, S. (2021) **New phylogenetic Markov models for inapplicable morphological characters** bioRxiv 2021.04.26.441495 [doi:10.1101/2021.04.26.441495](https://doi.org/10.1101/2021.04.26.441495)
 
@@ -75,7 +75,7 @@ Examples of data content along the axes of taxonomy and anatomy are given below.
 
 * Jackson, L.M., Fernando, P.C., Hanscom, J.S., Balhoff, J.P., Mabee, P.M. (2018) **Automated integration of trees and traits: a case study using paired fin loss across teleost fishes.** Systematic Biology, 67(4):559–575, [doi:10.1093/sysbio/syx098](https://doi.org/10.1093/sysbio/syx098)
 
- _Example of applying OntoTrace to generate a synthetic presence-absence matrix for a large scale macroevolutionary study._
+  _Example of applying OntoTrace to generate a synthetic presence-absence matrix for a large scale macroevolutionary study._
 
 * Balhoff JP, Phenoscape Project Team. **The Phenoscape Knowledgebase: tools and APIs for computing across phenotypes from evolutionary diversity and model organisms.** bioRxiv. 2016. p. 071951. [doi:10.1101/071951](http://doi.org/10.1101/071951)
 
