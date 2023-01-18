@@ -1,31 +1,5 @@
 ## Resources for learning about the Phenoscape KB
 
-### Papers:
-
-* Porto, D.S., Dahdul, W.M., Lapp, H., Balhoff, J.P., Vision, T.J., Mabee, P.M., and Uyeda, J. (2022) **Assessing bayesian phylogenetic information content of morphological data using knowledge from anatomy ontologies.** Systematic Biology. [doi:10.1093/sysbio/syac022](https://doi.org/10.1093/sysbio/syac022)
-
-  _Paper that describes evaluating phylogenetic information across characters for correspondence to the hierarchical structure and dependencies of anatomy, using anatomical dependencies and semantic similarity distance matrices obtained from Phenoscape KB._
-
-* Tarasov, S. (2021) **New phylogenetic Markov models for inapplicable morphological characters** bioRxiv 2021.04.26.441495 [doi:10.1101/2021.04.26.441495](https://doi.org/10.1101/2021.04.26.441495)
-
-  _Paper that describes the models used in PARAMO and rphenoscate for analysis of anatomically dependent morphological characters. For additional descriptions of the models, see the [**corHMM vignette**](https://cran.r-project.org/web/packages/corHMM/vignettes/corHMMv2.1-vignette.pdf)._
-
-* Tarasov, S., Mikó, I., Yoder, M.J., Uyeda, J.C. (2019) **PARAMO: A pipeline for reconstructing ancestral anatomies using ontologies and stochastic mapping.** Insect Systematics and Diversity, Volume 3, Issue 6, [doi:10.1093/isd/ixz009](https://doi.org/10.1093/isd/ixz009)
-
-  _Paper that demonstrates the use of anatomical dependencies such as those available through Phenoscape KB to reconstruct the evolution of anatomical entities at different hierarchical levels._
-
-* Balhoff JP, Phenoscape Project Team. **The Phenoscape Knowledgebase: tools and APIs for computing across phenotypes from evolutionary diversity and model organisms.** bioRxiv. 2016. p. 071951. [doi:10.1101/071951](http://doi.org/10.1101/071951)
-
-  _A short read (2 pages) that gives an overview of the data sources and ontologies going into building the KB, the tools and steps involved in building, and the web-service interfaces._
-
-* Dececchi TA, Balhoff JP, Lapp H, Mabee PM. **Toward synthesizing our knowledge of morphology: using ontologies and machine reasoning to extract presence/absence evolutionary phenotypes across studies.** Syst Biol. 2015;64: 936–952. [doi:10.1093/sysbio/syv031](http://doi.org/10.1093/sysbio/syv031)
-
-  _Paper describing how the KB uses machine reasoning to synthesize presence/absence characters that are implied but not expressly stated by published phenotype descriptions._
-
-* Manda P, Balhoff JP, Lapp H, Mabee P, Vision TJ. **Using the phenoscape knowledgebase to relate genetic perturbations to phenotypic evolution.** Genesis. 2015;53: 561–571. [doi:10.1002/dvg.22878](http://doi.org/10.1002/dvg.22878)
-
-  _Paper describing how algorithms for calculating semantic similarity and significance allow obtaining taxa with evolutionary phenotype transitions semantically similar to the phenotypes of a gene when mutated or knocked out._
-
 ### Tutorials
 
 * “Short Course: [Phylogenetic Comparative Analysis of Integrated Anatomical Traits:](https://phenoscape.org/scate-shortcourse/index.html)”. This tutorial covers using the KB user interface, RPhenoscaPe and PARAMO to access phenotypes and associated semantic data from the KB. The materials are available in RMarkdown files that can be run interactively in the R environment, or the rendered versions can be viewed for RPhenoscape [here](https://phenoscape.org/scate-shortcourse/articles/01_rphenoscape.html) and PARAMO [here](https://phenoscape.org/scate-shortcourse/articles/PARAMO.html).
@@ -80,3 +54,29 @@ Examples of data content along the axes of taxonomy and anatomy are given below.
 * Schematic of the triple model in which data are represented in the KB ([high-res version](https://wiki.phenoscape.org/wg/phenoscape/images/1/18/PhenoscapeKB-RDF-model.png)):
 
     [![Triple model of the data in the KB](https://wiki.phenoscape.org/wg/phenoscape/images/1/18/PhenoscapeKB-RDF-model.png)](https://wiki.phenoscape.org/wiki/KB_build_process#RDF_data_model)
+
+### Papers:
+
+* Porto, D.S., Dahdul, W.M., Lapp, H., Balhoff, J.P., Vision, T.J., Mabee, P.M., and Uyeda, J. (2022) **Assessing bayesian phylogenetic information content of morphological data using knowledge from anatomy ontologies.** Systematic Biology. [doi:10.1093/sysbio/syac022](https://doi.org/10.1093/sysbio/syac022)
+
+  _Paper that describes evaluating phylogenetic information across characters for correspondence to the hierarchical structure and dependencies of anatomy, using anatomical dependencies and semantic similarity distance matrices obtained from Phenoscape KB._
+
+* Tarasov, S. (2021) **New phylogenetic Markov models for inapplicable morphological characters** bioRxiv 2021.04.26.441495 [doi:10.1101/2021.04.26.441495](https://doi.org/10.1101/2021.04.26.441495)
+
+  _Paper that describes the models used in PARAMO and rphenoscate for analysis of anatomically dependent morphological characters. For additional descriptions of the models, see the [**corHMM vignette**](https://cran.r-project.org/web/packages/corHMM/vignettes/corHMMv2.1-vignette.pdf)._
+
+* Tarasov, S., Mikó, I., Yoder, M.J., Uyeda, J.C. (2019) **PARAMO: A pipeline for reconstructing ancestral anatomies using ontologies and stochastic mapping.** Insect Systematics and Diversity, Volume 3, Issue 6, [doi:10.1093/isd/ixz009](https://doi.org/10.1093/isd/ixz009)
+
+  _Paper that demonstrates the use of anatomical dependencies such as those available through Phenoscape KB to reconstruct the evolution of anatomical entities at different hierarchical levels._
+
+* Balhoff JP, Phenoscape Project Team. **The Phenoscape Knowledgebase: tools and APIs for computing across phenotypes from evolutionary diversity and model organisms.** bioRxiv. 2016. p. 071951. [doi:10.1101/071951](http://doi.org/10.1101/071951)
+
+  _A short read (2 pages) that gives an overview of the data sources and ontologies going into building the KB, the tools and steps involved in building, and the web-service interfaces._
+
+* Dececchi TA, Balhoff JP, Lapp H, Mabee PM. **Toward synthesizing our knowledge of morphology: using ontologies and machine reasoning to extract presence/absence evolutionary phenotypes across studies.** Syst Biol. 2015;64: 936–952. [doi:10.1093/sysbio/syv031](http://doi.org/10.1093/sysbio/syv031)
+
+  _Paper describing how the KB uses machine reasoning to synthesize presence/absence characters that are implied but not expressly stated by published phenotype descriptions._
+
+* Manda P, Balhoff JP, Lapp H, Mabee P, Vision TJ. **Using the phenoscape knowledgebase to relate genetic perturbations to phenotypic evolution.** Genesis. 2015;53: 561–571. [doi:10.1002/dvg.22878](http://doi.org/10.1002/dvg.22878)
+
+  _Paper describing how algorithms for calculating semantic similarity and significance allow obtaining taxa with evolutionary phenotype transitions semantically similar to the phenotypes of a gene when mutated or knocked out._
