@@ -28,7 +28,9 @@
 
 ### Tutorials
 
-* “Short Course: [Phylogenetic Comparative Analysis of Integrated Anatomical Traits:](https://phenoscape.org/scate-shortcourse/index.html)”. This tutorial covers using the KB user interface, RPhenoscape and PARAMO to access phenotypes and associated semantic data from the KB. The materials are available in RMarkdown files that can be run interactively in the R environment, or the rendered versions can be viewed for RPhenoscape [here](https://phenoscape.org/scate-shortcourse/articles/01_rphenoscape.html) and PARAMO [here](https://phenoscape.org/scate-shortcourse/articles/PARAMO.html).
+* “Short Course: [Phylogenetic Comparative Analysis of Integrated Anatomical Traits:](https://phenoscape.org/scate-shortcourse/index.html)”. This tutorial covers using the KB user interface, RPhenoscaPe and PARAMO to access phenotypes and associated semantic data from the KB. The materials are available in RMarkdown files that can be run interactively in the R environment, or the rendered versions can be viewed for RPhenoscape [here](https://phenoscape.org/scate-shortcourse/articles/01_rphenoscape.html) and PARAMO [here](https://phenoscape.org/scate-shortcourse/articles/PARAMO.html).
+
+* [Vignettes in the rphenoscaTe package](https://github.com/uyedaj/rphenoscate) demonstrate how to use the R packages rphenoscaTe and rphenoscaPe to perform semantic-aware evolutionary analyses of morphological data.
 
 * Phenex [youtube tutorial](https://www.youtube.com/channel/UCEJqJ6r00D5W61tv1K4xDvA?themeRefresh=1). Short demo videos on using Phenex to annotate phylogenetic matrices with ontology terms using the Entity–Quality syntax for describing phenotypes.
 
