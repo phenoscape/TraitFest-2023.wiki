@@ -61,7 +61,7 @@ Examples of data content along the axes of taxonomy and anatomy are given below.
 
   _Paper that describes evaluating phylogenetic information across characters for correspondence to the hierarchical structure and dependencies of anatomy, using anatomical dependencies and semantic similarity distance matrices obtained from Phenoscape KB._
 
-* Fernando, P.C., Mabee, P.M., Zeng, E. (2021) Gene network module changes associated with the vertebrate fin to limb transition. bioRxiv 2021.01.28.428646; [doi:10.1101/2021.01.28.428646](https://doi.org/10.1101/2021.01.28.428646)
+* Fernando, P.C., Mabee, P.M., Zeng, E. (2021) **Gene network module changes associated with the vertebrate fin to limb transition.** bioRxiv 2021.01.28.428646; [doi:10.1101/2021.01.28.428646](https://doi.org/10.1101/2021.01.28.428646)
 
   _Paper that describes a network-based computational method for identifying gene module changes at key vertebrate evolutionary transitions._
 
