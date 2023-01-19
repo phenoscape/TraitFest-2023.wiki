@@ -23,7 +23,7 @@ This glossary contains a list of commonly used ontology-related terms, particula
 
     + Two phenotypes linked to the same character state at least once have _strong evidence for mutual compatibility_, and thus indicate that the phenotypes can be clustered into the same character state.
 
-    + Two phenotypes linked to the same character at least once, but not to the same character state, have _strong evidence for mutual exclusivity_, and thus may represent different character states of the same character. See [rPhenoscape documentation](https://rphenoscape.phenoscape.org/reference/mutually_exclusive.html) for a full description of the mutual exclusivity functions.
+    + Two phenotypes linked to the same character at least once, but not to the same character state, have _strong evidence for mutual exclusivity_, and thus may represent different character states of the same character. See [RPhenoscape documentation](https://rphenoscape.phenoscape.org/reference/mutually_exclusive.html) for a full description of the mutual exclusivity functions.
 
 * **Ontology** - [Ontologies](https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html) are knowledge graphs that represent the knowledge for a particular domain (e.g., anatomy, taxonomy, environment), with terms (concepts) linked by well-defined relationships.
 
