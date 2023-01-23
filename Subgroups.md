@@ -1,8 +1,8 @@
 Title and document your subgroup here.
 
-## _Subgroup 1_
-* Goal:
-* Members:
+## _Subgroup 1_ Images to traits
+* Goal: Draft a paper outlining tools and pipelines available for annotating characters (presence/absence; shape; color; size)
+* Members: Jennifer C. Girón, Bahadir Altintas, Xiaojun Wang, Arthur Porto (part).
 
 _Descriptive text ..._
 
