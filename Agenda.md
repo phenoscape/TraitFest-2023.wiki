@@ -22,7 +22,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 * 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day
 * 9:30am - 5.30pm: Work in subgroups
 
-_Each subgroup to coordinate coffee and lunch breaks. Lunch is planned to be catered at around 12-12.30pm._
+_Each subgroup to coordinate coffee and lunch breaks._
 
 ## Day 4 (Jan 26)
 <!-- * 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day -->
