@@ -24,6 +24,9 @@ _Descriptive text ..._
 * Goal: Create a repository for various kinds of traits and make it work. 
 * Members: Sergei Tarasov, Anahi Espindola, Isadora Fluck, István Mikó, Meghan Balk, Giulio Montanaro
 
+** Range and climatic traits
+ * Members: Anahi Espindola, Isadora Fluck
+
 _Descriptive text ..._
 
 
