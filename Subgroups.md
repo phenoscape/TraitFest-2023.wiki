@@ -1,0 +1,64 @@
+Title and document your subgroup here.
+
+## _Subgroup 1_
+* Goal:
+* Members:
+
+_Descriptive text ..._
+
+## _Subgroup 2_
+* Goal:
+* Members:
+
+_Descriptive text ..._
+
+
+## _Subgroup 3_
+* Goal:
+* Members:
+
+_Descriptive text ..._
+
+
+## _Subgroup 4_
+* Goal:
+* Members:
+
+_Descriptive text ..._
+
+
+## _Subgroup 5_
+* Goal:
+* Members:
+
+_Descriptive text ..._
+
+
+## _Subgroup 6_
+* Goal:
+* Members:
+
+_Descriptive text ..._
+
+
+## _Subgroup 7_
+* Goal:
+* Members:
+
+_Descriptive text ..._
+
+
+## _Subgroup 8_
+* Goal:
+* Members:
+
+_Descriptive text ..._
+
+
+## _Subgroup 9_
+* Goal:
+* Members:
+
+_Descriptive text ..._
+
+
