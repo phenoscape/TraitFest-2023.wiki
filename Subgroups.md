@@ -21,7 +21,7 @@ _Descriptive text ..._
 
 
 ## _Subgroup 4 and 5_ Trait Repository
-* Goal: Create a repository for various kinds of traits and make it working. 
+* Goal: Create a repository for various kinds of traits and make it work. 
 * Members: Sergei Tarasov, 
 
 _Descriptive text ..._
