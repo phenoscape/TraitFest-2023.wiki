@@ -22,7 +22,7 @@ _Descriptive text ..._
 
 ## _Subgroup 4 and 5_ Trait Repository
 * Goal: Create a repository for various kinds of traits and make it work. 
-* Members: Sergei Tarasov, Anahi Espindola, Isadora Fluck, István Mikó, Meghan Balk, Giulio Montanaro
+* Members: Sergei Tarasov, Anahi Espindola, Isadora Fluck, István Mikó, Meghan Balk, Giulio Montanaro, Jim Balhoff, Paula Mabee
 
 ** Range and climatic traits
  * Members: Anahi Espindola, Isadora Fluck
