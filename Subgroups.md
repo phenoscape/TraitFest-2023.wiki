@@ -2,7 +2,7 @@ Title and document your subgroup here.
 
 ## _Subgroup 1: Images to traits_
 * Goal: Draft a paper outlining tools and pipelines available for annotating characters from images (presence/absence; shape; color; size)
-* Members: Jennifer C. Girón, Bahadir Altintas, Xiaojun Wang, Israel Borokini, Arthur Porto (part), István Mikó (part), Meghan Balk (part), Wasila Daddul (part)
+* Members: Jennifer C. Girón, Bahadir Altintas, Xiaojun Wang, Israel Borokini, Arthur Porto (part), István Mikó (part), Meghan Balk (part), Wasila Dahdul (part)
 
 _Descriptive text ..._
 
