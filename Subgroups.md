@@ -20,18 +20,12 @@ _Descriptive text ..._
 _Descriptive text ..._
 
 
-## _Subgroup 4_ Repository #1
-* Goal:
-* Members:
+## _Subgroup 4 and 5_ Repository #1
+* Goal: Create a repository for various kinds of traits and make it working. 
+* Members: Sergei Tarasov, 
 
 _Descriptive text ..._
 
-
-## _Subgroup 5_ Repository #2
-* Goal:
-* Members:
-
-_Descriptive text ..._
 
 
 ## _Subgroup 6_
