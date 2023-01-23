@@ -45,17 +45,8 @@ _Descriptive text ..._
 * Members: Arthur Porto, Meghan Balk, Wasila Dahdul, Diego Sasso Porto, Jim Balhoff
 
 
-## _Subgroup 8_
-* Goal:
-* Members:
+## _Subgroup 8: ubeRsim_
+* Goal: Create an R package that can efficiently calculate a range of semantic similarity metrics without requiring ontologies and data to be part of the Phenoscape KB.
+* Members: Hilmar Lapp
 
-_Descriptive text ..._
-
-
-## _Subgroup 9_
-* Goal:
-* Members:
-
-_Descriptive text ..._
-
-
+Most of the description is in [this project idea](https://github.com/phenoscape/TraitFest-2023/issues/20).
