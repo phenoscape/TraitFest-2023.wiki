@@ -19,13 +19,12 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | 6:30 | Dinner
  
 ## Days 2-3 (Jan 24-25)
-* 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day
-* 9:30am - 5.30pm: Work in subgroups
+* 9:30am - 5.00pm: Work in subgroups
+* 5:00pm Afternoon Standup: Accomplishments and challenges of the day, goals for next day
 
 _Each subgroup to coordinate coffee and lunch breaks._
 
 ## Day 4 (Jan 26)
-<!-- * 9:00am Morning Standup: Accomplishments and challenges of the previous day, goals for this day -->
 * 12:00pm 
   - _Catered lunch_
   - Report out from subgroups on accomplishments, challenges, follow-up plans
