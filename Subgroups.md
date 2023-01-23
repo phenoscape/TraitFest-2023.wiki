@@ -27,6 +27,8 @@ _Descriptive text ..._
 ** Range and climatic traits
  * Members: Anahi Espindola, Isadora Fluck
 
+Our repository [PhenoRepo](https://github.com/phenoscape/pheno-repo).
+
 _Descriptive text ..._
 
 
