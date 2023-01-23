@@ -20,14 +20,14 @@ _Descriptive text ..._
 _Descriptive text ..._
 
 
-## _Subgroup 4_
+## Repository #1
 * Goal:
 * Members:
 
 _Descriptive text ..._
 
 
-## _Subgroup 5_
+## Repository #2
 * Goal:
 * Members:
 
