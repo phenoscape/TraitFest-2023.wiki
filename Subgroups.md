@@ -15,7 +15,7 @@ _Descriptive text ..._
 
 ## _Subgroup 3_
 * Goal: To create a pipeline to generate networks representing trait dependancies from a character matrix + ontology annotations 
-* Members: Joe Keating; Diego S. Porto; Elie Alhajjar 
+* Members: Joe Keating; Diego S. Porto; Elie Alhajjar; Hilmar Lapp
 
 _Descriptive text ..._
 
