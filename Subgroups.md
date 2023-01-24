@@ -35,15 +35,6 @@ Our repository [PhenoRepo](https://github.com/phenoscape/pheno-repo).
 
 _Descriptive text ..._
 
-
-
-## _Subgroup 6_
-* Goal:
-* Members:
-
-_Descriptive text ..._
-
-
 ## _Subgroup 7_ Bryozoan Resurrection
 * Goal: Create a workflow to extract images and captions from PDFs of bryozoan morphology into a usable format and explore using a text annotation tool (ChatGPT) to mine captions for anatomical terms 
 * Members: Arthur Porto, Meghan Balk, Wasila Dahdul, Diego Sasso Porto, Jim Balhoff
