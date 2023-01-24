@@ -7,10 +7,14 @@ Title and document your subgroup here.
 Here is a link to our [working document](https://docs.google.com/document/d/1DKytOEDs-GacE7L7MPeSbVB3p6cE6cUE6SrL0hnA94Y/edit) that outlines the sections that we want to tackle. Feel free to add to it: references, resources, additional sections.
 
 ## _Subgroup 2_
-* Goal:
-* Members:
+* Behavioral subgroup
+  * Goal:
+  * Members:
 
-_Descriptive text ..._
+* Image subgroup
+  * Goal: establish working pipeline for automating landmarks on 2D images to obtain tooth measurements. We are also developing and 
+    implementing a pipeline to evaluate the utility of point vs line based landmarks. 
+  * Members: Caleb Charpentier, Basanta Khakurel, Brenen Wynd
 
 
 ## _Subgroup 3_
