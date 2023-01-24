@@ -48,5 +48,6 @@ _Descriptive text ..._
 ## _Subgroup 8: ubeRsim_
 * Goal: Create an R package that can efficiently calculate a range of semantic similarity metrics without requiring ontologies and data to be part of the Phenoscape KB.
 * Members: Hilmar Lapp
+* Product(s): [phenoscape/ubeRsim](https://github.com/phenoscape/ubeRsim)
 
-Most of the description is in [this project idea](https://github.com/phenoscape/TraitFest-2023/issues/20).
+Most of the description is in [this project idea](https://github.com/phenoscape/TraitFest-2023/issues/20). 
