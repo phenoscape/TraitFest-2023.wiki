@@ -8,8 +8,8 @@ Here is a link to our [working document](https://docs.google.com/document/d/1DKy
 
 ## _Subgroup 2_
 * Behavioral subgroup
-  * Goal:
-  * Members:
+  * Goal: Build a pipeline using existing tools to quantify behavior in Arachnids and Lepidoptera. 
+  * Members:Lin Yan, Christopher Lawrence
 
 * Image subgroup
   * Goal: establish working pipeline for automating landmarks on 2D images to obtain tooth measurements. We are also developing and 
