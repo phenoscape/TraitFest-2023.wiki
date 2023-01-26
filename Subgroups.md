@@ -37,6 +37,8 @@ Wrote a workflow and infrastructure to apply reasoning to the data. Included set
 
 We also used [PhenoScript](https://github.com/sergeitarasov/PhenoScript) to create owl files from Darwin Core Archives from occurrence data. Environmental data and measurement data were converted into PhenoScript format, which then was converted to owl and uploaded to the PhenoRepo. These were also converted to human readable markdown syntax that may be included into the Darwin Core Archives or publication.
 
+See our [presentation](https://docs.google.com/presentation/d/1ATCcP4LyD8mXbyg00RN5d9U6CcCTAFX3J0hfbVILPk8/edit?usp=sharing)
+
 
 
 ## _Subgroup 7_ Bryozoan Resurrection
