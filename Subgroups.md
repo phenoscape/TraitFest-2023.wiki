@@ -41,7 +41,7 @@ See our [presentation](https://docs.google.com/presentation/d/1ATCcP4LyD8mXbyg00
 
 
 
-## _Subgroup 7_ Bryozoan Resurrection
+## _Subgroup 7 Bryozoan Resurrection_
 * Goal: Create a workflow to extract images and captions from PDFs of bryozoan morphology into a usable format and explore using a text annotation tool (ChatGPT) to mine captions for anatomical terms 
 * Members: Arthur Porto, Meghan Balk, Wasila Dahdul, Diego Sasso Porto, Jim Balhoff
 * Products: 
