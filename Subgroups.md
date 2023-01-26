@@ -15,6 +15,7 @@ Here is a link to our [working document](https://docs.google.com/document/d/1DKy
   * Goal: establish working pipeline for automating landmarks on 2D images to obtain tooth measurements. We are also developing and 
     implementing a pipeline to evaluate the utility of point vs line based landmarks. 
   * Members: Caleb Charpentier, Basanta Khakurel, Brenen Wynd
+  * Product: https://github.com/calcharp/TraitFest_ml-morph
 
 
 ## _Subgroup 3_
