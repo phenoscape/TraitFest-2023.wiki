@@ -52,7 +52,7 @@ See our [presentation](https://docs.google.com/presentation/d/1ATCcP4LyD8mXbyg00
     - output than 2874 images; 881 are useful
     - next steps: parse json files of captions to extract information
     - create dataset of bryozoan traits for input into the KB
-    - create pipeline from images & text to trait matrix to KB to case study
+    - create [pipeline](https://docs.google.com/drawings/d/16MkhhhulWRJw64zVsxPRdJDmQc55MSqk76cOY2WaRlU/edit) from images & text to trait matrix to KB to case study
 
 
 ## _Subgroup 8: ubeRsim_
