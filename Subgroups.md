@@ -46,15 +46,25 @@ See our [presentation](https://docs.google.com/presentation/d/1ATCcP4LyD8mXbyg00
 * Members: Arthur Porto, Meghan Balk, Wasila Dahdul, Diego Sasso Porto, Jim Balhoff
 * Products: 
   - [Bryozoan Attribute Ontology](https://github.com/megbalk/bryo)
-    - added 11 new terms
+    - results:
+      - added 11 new terms
+    - next steps:
+      - add anatomical terms
+      - add trait terms derived from LitBryo output
+      - merge with OBA and UBERON
+    - potential snafus:
+      - unable to merge with OBA or UBERON
   - [LitBryo](https://github.com/megbalk/lit-bryo)
-    - extracted images from 441 pdfs
-    - output than 2874 images; 881 are useful
+    - results:
+      - extracted images from 441 pdfs
+      - output than 2874 images; 881 are useful
     - next steps:
       - parse json files of captions to extract information
-      - create dataset of bryozoan traits for input into the KB
-      - create [pipeline](https://docs.google.com/drawings/d/16MkhhhulWRJw64zVsxPRdJDmQc55MSqk76cOY2WaRlU/edit) from images & text to trait matrix to KB to case study
-    - things to think about
+      - create dataset of bryozoan traits
+      - input trait dataset into the KB and FuTRES
+      - create [pipeline](https://docs.google.com/drawings/d/16MkhhhulWRJw64zVsxPRdJDmQc55MSqk76cOY2WaRlU/edit) from images & text to trait matrix to datastore
+      - write up Bryozoans as a case study for the above pipeline
+    - potential snafus:
       - reproducibility with images; perhaps use a csv of pdfs from which the images came from
 
 
