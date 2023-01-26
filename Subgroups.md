@@ -53,11 +53,14 @@ See our [presentation](https://docs.google.com/presentation/d/1ATCcP4LyD8mXbyg00
       - add anatomical terms
       - add trait terms derived from LitBryo output
       - merge with OBA and UBERON
+      - submit to OBO
     - potential snafus:
       - unable to merge with OBA or UBERON
   - [LitBryo](https://github.com/megbalk/lit-bryo)
     - results:
       - extracted images from 441 pdfs
+      - used already trained ML to sort out the images
+      - did a surprisingly good job of recognizing non-SEM images that are bryozoans and separating out SEM images that are not bryozoans
       - output of 2874 images; 881 are useful
     - next steps:
       - parse json files of captions to extract information
@@ -67,6 +70,7 @@ See our [presentation](https://docs.google.com/presentation/d/1ATCcP4LyD8mXbyg00
       - write up Bryozoans as a case study for the above pipeline
     - potential snafus:
       - reproducibility with images; perhaps use a csv of pdfs from which the images came from
+      - older images may be difficult
 
 
 ## _Subgroup 8: ubeRsim_
