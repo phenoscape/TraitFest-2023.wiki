@@ -57,7 +57,7 @@ See our [presentation](https://docs.google.com/presentation/d/1ATCcP4LyD8mXbyg00
   - [LitBryo](https://github.com/megbalk/lit-bryo)
     - results:
       - extracted images from 441 pdfs
-      - output than 2874 images; 881 are useful
+      - output of 2874 images; 881 are useful
     - next steps:
       - parse json files of captions to extract information
       - create dataset of bryozoan traits
