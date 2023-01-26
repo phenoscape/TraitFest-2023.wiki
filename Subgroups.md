@@ -18,10 +18,10 @@ Here is a link to our [working document](https://docs.google.com/document/d/1DKy
 
 
 ## _Subgroup 3_
-* Goal: To create a pipeline to generate networks representing trait dependancies from a character matrix + ontology annotations 
+* Goal: To create a pipeline to generate networks representing trait dependencies from a character matrix + ontology annotations. 
 * Members: Joe Keating; Diego S. Porto; Elie Alhajjar; Hilmar Lapp (part)
 
-_Descriptive text ..._
+We created a pipeline---PhenoNet---to study the evolution of complexity in fishes. Basically we modeled each taxon as a graph containing all anatomical entities and their dependencies and then employed graph-based metrics to describe organismal complexity and reconstruct it along the tree. The pipeline is available through an R script in the TraitFest repo.
 
 
 ## _Subgroup 4 and 5 Trait Repository_
