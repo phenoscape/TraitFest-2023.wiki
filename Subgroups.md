@@ -54,6 +54,8 @@ See our [presentation](https://docs.google.com/presentation/d/1ATCcP4LyD8mXbyg00
       - parse json files of captions to extract information
       - create dataset of bryozoan traits for input into the KB
       - create [pipeline](https://docs.google.com/drawings/d/16MkhhhulWRJw64zVsxPRdJDmQc55MSqk76cOY2WaRlU/edit) from images & text to trait matrix to KB to case study
+    - things to think about
+      - reproducibility with images; perhaps use a csv of pdfs from which the images came from
 
 
 ## _Subgroup 8: ubeRsim_
