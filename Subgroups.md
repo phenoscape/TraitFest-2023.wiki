@@ -28,12 +28,16 @@ _Descriptive text ..._
 * Goal: Create a repository for various kinds of traits and make it work. 
 * Members: Sergei Tarasov, Anahi Espindola, Isadora Fluck, István Mikó, Meghan Balk, Giulio Montanaro, Jim Balhoff, Paula Mabee, Jennifer C. Girón (part), Katja Seltmann, Michele Rossini
 
-** Range and climatic traits
+** Range and climatic traits subgroup
  * Members: Anahi Espindola, Isadora Fluck
 
-Our repository [PhenoRepo](https://github.com/phenoscape/pheno-repo).
+We created the repository [PhenoRepo](https://github.com/phenoscape/pheno-repo), a repository of semantic traits for any phenotypes, including morphological, ecological, and environmental data. Users can upload owl files to the GitHub repository, indexed in the repo. This is an instance-based repository. We created the repository and tested it with data from diverse sources.
 
-_Descriptive text ..._
+Wrote a workflow and infrastructure to apply reasoning to the data. Included setting up a Docker image, can upload owl and export a queriable triple store database.
+
+We also used [PhenoScript](https://github.com/sergeitarasov/PhenoScript) to create owl files from Darwin Core Archives from occurrence data. Environmental data and measurement data were converted into PhenoScript format, which then was converted to owl and uploaded to the PhenoRepo. These were also converted to human readable markdown syntax that may be included into the Darwin Core Archives or publication.
+
+
 
 ## _Subgroup 7_ Bryozoan Resurrection
 * Goal: Create a workflow to extract images and captions from PDFs of bryozoan morphology into a usable format and explore using a text annotation tool (ChatGPT) to mine captions for anatomical terms 
