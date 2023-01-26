@@ -45,8 +45,14 @@ See our [presentation](https://docs.google.com/presentation/d/1ATCcP4LyD8mXbyg00
 * Goal: Create a workflow to extract images and captions from PDFs of bryozoan morphology into a usable format and explore using a text annotation tool (ChatGPT) to mine captions for anatomical terms 
 * Members: Arthur Porto, Meghan Balk, Wasila Dahdul, Diego Sasso Porto, Jim Balhoff
 * Products: 
-- [Bryozoan Attribute Ontology](https://github.com/megbalk/bryo)
-- [LitBryo](https://github.com/megbalk/lit-bryo)
+  - [Bryozoan Attribute Ontology](https://github.com/megbalk/bryo)
+    - added 11 new terms
+  - [LitBryo](https://github.com/megbalk/lit-bryo)
+    - extracted images from 441 pdfs
+    - output than 2874 images; 881 are useful
+    - next steps: parse json files of captions to extract information
+    - create dataset of bryozoan traits for input into the KB
+    - create pipeline from images & text to trait matrix to KB to case study
 
 
 ## _Subgroup 8: ubeRsim_
