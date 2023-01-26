@@ -56,6 +56,8 @@ See our [presentation](https://docs.google.com/presentation/d/1ATCcP4LyD8mXbyg00
       - submit to OBO
     - potential snafus:
       - unable to merge with OBA or UBERON
+      - constrained by UBERON, may need a separate application ontology
+      - possibly too few terms to be meaningful for character matrices and inferences?
   - [LitBryo](https://github.com/megbalk/lit-bryo)
     - results:
       - extracted images from 441 pdfs
