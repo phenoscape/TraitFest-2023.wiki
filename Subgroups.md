@@ -4,12 +4,12 @@ Title and document your subgroup here.
 * Goal: Draft a paper outlining tools and pipelines available for annotating characters from images (presence/absence; shape; color; size)
 * Members: Jennifer C. Girón, Bahadir Altintas, Xiaojun Wang, Israel Borokini, Arthur Porto (part), István Mikó (part), Meghan Balk (part), Wasila Dahdul (part)
 
-Here is a link to our [working document](https://docs.google.com/document/d/1DKytOEDs-GacE7L7MPeSbVB3p6cE6cUE6SrL0hnA94Y/edit) that outlines the sections that we want to tackle. Feel free to add to it: references, resources, additional sections.
+Here is a link to our [resources document](https://docs.google.com/document/d/1DKytOEDs-GacE7L7MPeSbVB3p6cE6cUE6SrL0hnA94Y/edit) with a list of tools and references dealing with images in biodiversity research. Feel free to add to it.
 
 ## _Subgroup 2_
 * Behavioral subgroup
   * Goal: Build a pipeline using existing tools to quantify behavior in Arachnids and Lepidoptera. 
-  * Members:Lin Yan, Christopher Lawrence
+  * Members: Lin Yan, Christopher Lawrence
 
 * Image subgroup
   * Goal: establish working pipeline for automating landmarks on 2D images to obtain tooth measurements. We are also developing and 
