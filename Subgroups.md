@@ -10,6 +10,7 @@ Here is a link to our [resources document](https://docs.google.com/document/d/1D
 * Behavioral subgroup
   * Goal: Build a pipeline using existing tools to quantify behavior in Arachnids and Lepidoptera. 
   * Members: Lin Yan, Christopher Lawrence
+  * Pipeline outline can be found [here](https://docs.google.com/document/d/15c-jxvq7sYhpI6H5aNipPUtl9ebRT-HQgMOl-AgdAO4/edit?usp=sharing). The code will be posted as the project progress. 
 
 * Image subgroup
   * Goal: establish working pipeline for automating landmarks on 2D images to obtain tooth measurements. We are also developing and 
