@@ -24,6 +24,7 @@ Here is a link to our [resources document](https://docs.google.com/document/d/1D
 * Members: Joe Keating; Diego S. Porto; Elie Alhajjar; Hilmar Lapp (part)
 
 We created a pipeline---PhenoNet---to study the evolution of complexity in fishes. Basically we modeled each taxon as a graph containing all anatomical entities and their dependencies and then employed graph-based metrics to describe organismal complexity and reconstruct it along the tree. The pipeline is available through an R script in the TraitFest repo.
+Link: https://github.com/phenoscape/TraitFest-2023/blob/main/PhenoNet.R
 
 
 ## _Subgroup 4 and 5 Trait Repository_
