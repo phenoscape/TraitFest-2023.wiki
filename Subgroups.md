@@ -17,6 +17,8 @@ Here is a link to our [resources document](https://docs.google.com/document/d/1D
     implementing a pipeline to evaluate the utility of point vs line based landmarks. 
   * Members: Caleb Charpentier, Basanta Khakurel, Brenen Wynd
   * Product: https://github.com/calcharp/TraitFest_ml-morph
+      DISCLAIMER: images are not publicly available as they are the primary data for a seperate, 
+      currently unpublished study. 
 
 
 ## _Subgroup 3_
