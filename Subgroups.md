@@ -13,7 +13,7 @@ Here is a link to our [resources document](https://docs.google.com/document/d/1D
   * Pipeline outline can be found [here](https://docs.google.com/document/d/15c-jxvq7sYhpI6H5aNipPUtl9ebRT-HQgMOl-AgdAO4/edit?usp=sharing). The code will be posted as the project progress. 
 
 * Image subgroup
-  * Goal: establish working pipeline for automating landmarks on 2D images to obtain tooth measurements. We are also developing and 
+  * Goal: establish working pipeline for automating landmarks on 2D images to obtain tooth measurements that can be found [here](https://github.com/calcharp/TraitFest_ml-morph/pull/1/commits/e4123f638ba7855d8abd70198015f66290c2bc82). We are also developing and 
     implementing a pipeline to evaluate the utility of point vs line based landmarks. 
   * Members: Caleb Charpentier, Basanta Khakurel, Brenen Wynd
   * Product: https://github.com/calcharp/TraitFest_ml-morph
